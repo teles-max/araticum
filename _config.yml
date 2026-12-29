@@ -1,0 +1,45 @@
+# ARATICUM — Pontão de Cultura Digital Araticum
+# Articulação e Comunicação Cultura Viva · parte da rede AGETACO
+# Jekyll + tema próprio (base: agetaco), com paleta do Cerrado.
+
+locale: pt-BR
+lang: pt-BR
+title: Araticum
+description: >-
+  Pontão de Cultura Digital Araticum — articulação e comunicação Cultura Viva,
+  parte da rede AGETACO. Tecnologias sociais, cultura digital e software livre no Cerrado.
+
+# URL pública do site (A preencher — ex.: teles-max.github.io/araticum)
+url: "https://teles-max.github.io"
+baseurl: "/araticum"
+
+# Marca em texto (sem imagem oficial). Logos oficiais/Cultura Viva NÃO são usados.
+logo_alt: "Araticum — Pontão de Cultura Digital, parte da rede AGETACO"
+logo_footer: ""
+
+# Representação (A preencher)
+author:
+  name: "A preencher"
+  role: "A preencher"
+  assinatura: "A preencher"
+
+# Paleta do Cerrado (substitui a paleta vermelha do agetaco)
+brand:
+  terra: "#A8472B"
+  dourado: "#D9A441"
+  pequi: "#E8C547"
+  buriti: "#5F7A3A"
+  folha: "#2F4A2A"
+  fundo: "#F4EBD8"
+  texto: "#4A3A2C"
+  ceu: "#6FA3B8"
+
+# Plugins (disponíveis na gem github-pages). Sem plugins gem por enquanto.
+plugins: []  # jekyll-feed é opcional; sem seção de notícias por enquanto
+
+# Páginas fixas ficam em _pages/
+include:
+  - _pages
+
+# Redes sociais (A preencher). Vazio = sem ícones no rodapé.
+social: []

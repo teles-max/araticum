@@ -1,0 +1,71 @@
+---
+layout: page
+title: Apoie o ARATICUM
+permalink: /apoie/
+description: "Apoie o ARATICUM e a rede AGETACO com uma doação via Pix. Você escolhe o valor."
+---
+
+{% include hero.html title="Apoie o ARATICUM" crumb="Início / Apoie" %}
+
+<div class="section">
+  <div class="container">
+    <div class="apoie">
+      <p class="lead">Sua doação fortalece a articulação, a formação e a comunicação comunitária de trabalhadoras e trabalhadores da Cultura Viva.</p>
+      <p>O valor vai para a organização da sociedade civil que mantém o ARATICUM e o Comunica Cultura Viva, além de outros projetos solidários de inclusão social, cultura digital e artes.</p>
+      <p>Vamos juntos pela cultura de paz, pela justiça climática e pelo bem viver.</p>
+      <p>Você escolhe quanto doar.</p>
+
+      <p>Escaneie o QR Code abaixo com o app do seu banco, ou copie o código Pix (“copia e cola”):</p>
+
+      <figure class="apoie-qr-wrap">
+        <img class="apoie-qr" src="{{ '/assets/img/qr-apoie.png' | relative_url }}" width="280" height="280" alt="QR Code Pix da AGETACO / ARATICUM — escaneie para doar">
+        <figcaption>Escaneie com o app do banco para doar via Pix.</figcaption>
+      </figure>
+
+      <div class="apoie-copy">
+        <button type="button" class="btn-apoie js-copy" data-pix="00020126580014br.gov.bcb.pix013665573790-95f0-4d2b-87fa-43f9fc19d3465204000053039865802BR5904OSCS6009Sao Paulo610901227-20062350531daqr1743453307179857437754434476304F4E4"><i class="fa-solid fa-copy"></i> Copiar código Pix</button>
+        <p class="copy-status" role="status" aria-live="polite"></p>
+      </div>
+
+      <p class="warn">
+        <i class="fa-regular fa-circle-info"></i>
+        No pagamento, o recebedor aparece como <strong>OSCS</strong>. É a conta da AGETACO, organização da sociedade civil que mantém esses projetos.
+      </p>
+    </div>
+  </div>
+</div>
+
+<script>
+  /* Copiar código Pix: navigator.clipboard com fallback (textarea + execCommand).
+     O código está só no atributo data-pix (não aparece em texto visível). */
+  (function () {
+    var btn = document.querySelector(".js-copy");
+    var status = document.querySelector(".copy-status");
+    if (!btn) return;
+
+    function mostrar(msg) {
+      if (!status) return;
+      status.textContent = msg;
+      setTimeout(function () { status.textContent = ""; }, 2500);
+    }
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = texto;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); mostrar("Código Pix copiado!"); } catch (e) { mostrar("Não foi possível copiar. Copie manualmente."); }
+      document.body.removeChild(ta);
+    }
+    var texto = btn.getAttribute("data-pix") || "";
+    btn.addEventListener("click", function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(texto).then(function () { mostrar("Código Pix copiado!"); }, fallback);
+      } else {
+        fallback();
+      }
+    });
+  })();
+</script>

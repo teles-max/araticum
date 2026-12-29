@@ -1,0 +1,20 @@
+<!-- Botão de doação reutilizável (modal). Incluído uma vez por página no layout.
+     Os botões com classe .js-donate abrem este modal.
+     VERSÃO ATUAL: doação "em definição" — sem _data/doacao.yml, sem chave PIX,
+     sem e-mail de doação. Preencher os dados depois, em _data/doacao.yml, quando houver. -->
+<div id="donate-modal" class="donate-modal" role="dialog" aria-modal="true" aria-label="Faça sua doação">
+  <div class="donate-card">
+    <button class="close" aria-label="Fechar">&times;</button>
+    <span class="footer-mark" style="margin:0 auto 12px; display:grid; place-items:center;" aria-hidden="true">A</span>
+    <h3>Faça sua doação</h3>
+    <p class="sub">Sua doação apoia a cultura do Cerrado, as tecnologias sociais e a rede de Pontos e Pontões de Cultura.</p>
+
+    <p class="warn">
+      <i class="fa-regular fa-circle-info"></i>
+      A chave de doação ainda está em definição. Em breve, aqui.
+    </p>
+    <p style="margin-top:14px;">
+      <a class="btn btn-terra btn-lg" href="{{ '/contato/' | relative_url }}">Fale com a gente</a>
+    </p>
+  </div>
+</div>

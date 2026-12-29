@@ -1,0 +1,14 @@
+# Navegação principal (usada no topo e no rodapé)
+# SEM _data/doacao.yml — a doação fica "em definição".
+- label: "Início"
+  url: "/"
+- label: "Sobre"
+  url: "/sobre/"
+- label: "Tecnologias sociais"
+  url: "/tecnologias-sociais/"
+- label: "Oficinas"
+  url: "/oficinas/"
+- label: "Comunica Cultura Viva"
+  url: "/comunica-cultura-viva/"
+- label: "Contato"
+  url: "/contato/"
